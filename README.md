@@ -1,17 +1,17 @@
-# Master-Alloy-Calculator
+# Master Alloy Calculator
 
 **A free educational alloy charge-calculation project** with two ways to use it: a browser-based Streamlit application and a downloadable native Windows desktop application.
 
-M-Alloy-CAL is intended for students, educators and engineers learning or checking alloy charge calculations. It is an educational engineering tool, not a certified production-control system. Always validate source data, assumptions and results with qualified metallurgical personnel.
+Master Alloy Calculator is intended for students, educators and engineers learning or checking alloy charge calculations. It is an educational engineering tool, not a certified production-control system. Always validate source data, assumptions and results with qualified metallurgical personnel.
 
 ## Choose your version
 
 | Version | How to use it | Access |
 |---|---|---|
-| **Web application** | Run M-Alloy-CAL in your browser; requires an internet connection and the hosted Streamlit service. | **[Open the M-Alloy-CAL web app](https://m-alloy-cal.streamlit.app/)** |
-| **Windows desktop application** | Download and install the standalone application. Calculations and local reference data work offline. | **[Download the latest Windows installer](https://github.com/saraawan2588-bit/M-Alloy-CAL/releases/latest)** |
+| **Web application** | Run Master Alloy Calculator in your browser; requires an internet connection and the hosted Streamlit service. | **[Open the Master Alloy Calculator web app](https://m-alloy-cal.streamlit.app/)** |
+| **Windows desktop application** | Download and install the standalone application. Calculations and local reference data work offline. | **[Download the latest Windows installer](https://github.com/saraawan2588-bit/Master-Alloy-Calculator/releases/latest)** |
 
-> **Web app:** [https://m-alloy-cal.streamlit.app/](https://m-alloy-cal.streamlit.app/) — use it in your browser. The Windows installer is published on the [GitHub Releases page](https://github.com/saraawan2588-bit/M-Alloy-CAL/releases/latest). Download the `.exe` installer from the latest release; it is the recommended option for most Windows users.
+> **Web app:** [https://m-alloy-cal.streamlit.app/](https://m-alloy-cal.streamlit.app/) — use it in your browser. The Windows installer is published on the [GitHub Releases page](https://github.com/saraawan2588-bit/Master-Alloy-Calculator/releases/latest). Download the `.exe` installer from the latest release; it is the recommended option for most Windows users.
 
 ### Windows desktop requirements
 
@@ -23,12 +23,12 @@ M-Alloy-CAL is intended for students, educators and engineers learning or checki
 
 ### Installation
 
-1. Open the [latest M-Alloy-CAL release](https://github.com/saraawan2588-bit/M-Alloy-CAL/releases/latest).
+1. Open the [latest Master Alloy Calculator release](https://github.com/saraawan2588-bit/Master-Alloy-Calculator/releases/latest).
 2. Download the file named `M-Alloy-CAL-Setup-...-x64.exe`.
 3. Run the installer and follow the on-screen instructions.
-4. Launch **M-Alloy-CAL** from the Start Menu or the optional desktop shortcut.
+4. Launch **Master Alloy Calculator** from the Start Menu or the optional desktop shortcut.
 
-To uninstall, use **Settings → Apps → Installed apps → M-Alloy-CAL → Uninstall**, or choose **Uninstall M-Alloy-CAL** in the Start Menu.
+To uninstall, use **Settings → Apps → Installed apps → Master Alloy Calculator → Uninstall**, or choose **Uninstall Master Alloy Calculator** in the Start Menu.
 
 If Windows displays a SmartScreen warning, it does not automatically mean the application is malicious; it can appear for unsigned or newly distributed applications. Do not bypass a warning unless you have verified that the installer came from this official repository. The initial installer is not code-signed, so Windows may identify its publisher as unknown. A logo or publisher label alone cannot remove SmartScreen warnings.
 
