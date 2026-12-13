@@ -1,6 +1,6 @@
 ; Inno Setup 6 script for a per-user Windows installer.
 ; Build after PyInstaller has created dist\M-Alloy-CAL.exe.
-#define MyAppName "M-Alloy-CAL"
+#define MyAppName "Master Alloy Calculator"
 #define MyAppVersion "0.3.0"
 #define MyAppPublisher "Sara Awan"
 #define MyAppExeName "M-Alloy-CAL.exe"
@@ -34,4 +34,4 @@ Name: "{autodesktop}\M-Alloy-CAL"; Filename: "{app}\{#MyAppExeName}"; IconFilena
 Name: "desktopicon"; Description: "Create a desktop shortcut"; GroupDescription: "Additional icons:"
 
 [Run]
-Filename: "{app}\{#MyAppExeName}"; Description: "Launch M-Alloy-CAL"; Flags: postinstall nowait skipifsilent
+Filename: "{app}\{#MyAppExeName}"; Description: "Launch Master Alloy Calculator"; Flags: postinstall nowait skipifsilent
