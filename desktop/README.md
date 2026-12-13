@@ -1,7 +1,8 @@
-# M-Alloy-CAL Desktop — Windows
+# Master Alloy Calculator — Windows desktop edition
 
-The desktop edition is developed on `desktop-conversion`. The Streamlit web
-entry point remains `app.py`; the desktop entry point is `desktop/main.py`.
+The desktop entry point is `desktop/main.py`; the Streamlit web entry point
+remains `app.py`. Desktop and web development share the repository's common
+calculation engine and are integrated through the `main` branch.
 
 The browser edition is live at https://m-alloy-cal.streamlit.app/; the Windows
 installer is distributed through the latest GitHub Release.
@@ -17,7 +18,7 @@ Both use the same root-level `calculator.py` engine and local alloy JSON databas
 
 ## Download and installation
 
-For the current test build, download the [Windows installer artifact from this successful Actions run](https://github.com/saraawan2588-bit/M-Alloy-CAL/actions/runs/46386874054). GitHub downloads a ZIP; extract it and run `M-Alloy-CAL-Setup-0.2.0-x64.exe`. This is temporary (subject to artifact expiry), not a permanent release. Permanent installers will be attached to the [GitHub Releases page](https://github.com/saraawan2588-bit/M-Alloy-CAL/releases). The installer creates a per-user Start Menu entry, an explicit **Uninstall M-Alloy-CAL** Start Menu shortcut, a standard Windows Installed Apps / Apps & Features uninstaller entry, and an optional desktop shortcut.
+For the current test build, download the [Windows installer artifact from this successful Actions run](https://github.com/saraawan2588-bit/Master-Alloy-Calculator/actions/runs/46386874054). GitHub downloads a ZIP; extract it and run `M-Alloy-CAL-Setup-0.2.0-x64.exe`. This is temporary (subject to artifact expiry), not a permanent release. Permanent installers will be attached to the [GitHub Releases page](https://github.com/saraawan2588-bit/Master-Alloy-Calculator/releases). The installer creates a per-user Start Menu entry, an explicit **Uninstall M-Alloy-CAL** Start Menu shortcut, a standard Windows Installed Apps / Apps & Features uninstaller entry, and an optional desktop shortcut.
 
 The installer is currently unsigned. Windows SmartScreen may therefore show an unknown-publisher or reputation warning. The app icon and installer publisher metadata do not substitute for a trusted code-signing certificate. For this test build, use only the artifact linked above from this repository's official Actions run. Future permanent installers will be attached to the Releases page.
 
