@@ -1,4 +1,4 @@
-# M-Alloy-CAL
+# Master-Alloy-Calculator
 
 **A free educational alloy charge-calculation project** with two ways to use it: a browser-based Streamlit application and a downloadable native Windows desktop application.
 
