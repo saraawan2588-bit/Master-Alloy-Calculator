@@ -1,7 +1,8 @@
 # Master Alloy Calculator — Windows desktop edition
 
-The desktop edition is developed on `desktop-conversion`. The Streamlit web
-entry point remains `app.py`; the desktop entry point is `desktop/main.py`.
+The desktop entry point is `desktop/main.py`; the Streamlit web entry point
+remains `app.py`. Desktop and web development share the repository's common
+calculation engine and are integrated through the `main` branch.
 
 The browser edition is live at https://m-alloy-cal.streamlit.app/; the Windows
 installer is distributed through the latest GitHub Release.
